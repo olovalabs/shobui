@@ -1,0 +1,19 @@
+{
+  "name": "shobui-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build"
+  },
+  "dependencies": {
+    "solid-js": "1.9.21"
+  },
+  "devDependencies": {
+    "@types/babel__core": "7.20.5",
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vite-plugin-solid": "2.11.17"
+  }
+}
